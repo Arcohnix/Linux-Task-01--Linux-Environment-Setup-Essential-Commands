@@ -33,9 +33,3 @@ Linux_Task_01_Sanket/
 | User | kali |
 | Uptime at capture | 4 min |
 
-## Screenshots To Add
-1. Desktop environment
-2. Terminal window
-3. System information
-4. Command executions (Parts B–E)
-5. `tree` output after directory creation
